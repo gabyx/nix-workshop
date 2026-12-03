@@ -106,7 +106,7 @@ following approaches:
 
 ## Part 1 - Nix, Flakes & Nix DevShell
 
-[Check the slides here.](https://sdsc-ordes.github.io/technical-presentation-sdsc/gh-pages/nix-workshop/part-1)
+[Check the slides here.](https://gabyx.github.io/technical-presentation-sdsc/gh-pages/nix-workshop/part-1)
 
 ## Part 2 - NixOS
 
